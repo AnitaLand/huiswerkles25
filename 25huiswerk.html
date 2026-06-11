@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang = "NL">
+    <head>
+        <meta charset = "utf-8">
+        <title>Huiswerk les 25</title>
+        <script
+        src="https://code.jquery.com/jquery-3.1.0.min.js">
+        <script type="text/javascript">
+            </script>
+               <style type="text/css">
+                body{
+                background-color: skyblue;
+                }
+                ul a{
+                color: white;
+                text-decoration: none;
+                }
+                li{
+                display: inline-block;
+                height: 22px;
+                width: 100px;
+                padding: 12px;
+                text-align: center;
+                color: white;
+                border-left: 2px solid green;
+                border-right: 1px solid green;
+                background-color: olive;
+                }
+                li:hover{
+                background-color: lightgreen;
+                border-style: none;
+                }
+                h1{
+                margin-left: 200px;
+                }
+                 input {
+                padding: 8px;
+                margin: 5px 0;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+               }
+               .gevuld {
+                background-color: #d4f8d4; /* lichtgroen */
+               }
+               </style>
+        </head>
+        <body>
+            <h1>Mijn website</h1>
+            <ul>
+            <li><a href="#">Pagina A</a></li>
+            <li><a href="#">Pagina B</a></li>
+            <li><a href="#">Pagina C</a></li>
+            <li><a href="#">Pagina D</a></li>
+            <li><a href="#">Pagina E</a></li>
+            <li><a href="#">Pagina F</a></li>
+            </ul>
+                <h2>Formulier</h2>
+                <label>Naam:</label><br>
+                <input type="text" class="veld"><br>
+                <label>Email:</label><br>
+                <input type="email" class="veld"><br>
+                <label>Telefoon:</label><br>
+                <input type="text" class="veld"><br>
+                <script>
+                $(document).ready(function () {
+                    $(".veld").on("input", function () {
+                        if ($(this).val().trim() !== "") {
+                            $(this).addClass("gevuld");
+                        } else {
+                            $(this).removeClass("gevuld");
+                        }
+                    });
+                });
+            </script>
+</body>
+</html>
